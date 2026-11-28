@@ -1,40 +1,58 @@
-# Bhavishya
+# Bhavishya Shield
 
-**Bhavishya stops your private details from slipping into AI chats.** Card numbers, Aadhaar and PAN,
-passwords, API keys, phone numbers and more are caught before they reach ChatGPT, Claude, Gemini and
-other AI apps. Pip, a small friendly helper, tells you what he caught and lets you decide.
-Everything stays on your Mac.
+**Stops your private details from slipping into AI chats.** Paste a card number, an Aadhaar number or an API
+key into ChatGPT, Claude or Gemini, and Shield catches it before it's sent. Pip, a small friendly helper, shows
+you what he found and lets you decide: send it anyway, or take it out. Everything is checked on your own Mac.
 
-## ⬇️ Download
+### ⬇️ [Download Bhavishya Shield for Mac](https://github.com/Adarshagnihotri0/bhavishya-sheild-public/releases/latest/download/Bhavishya-Shield.dmg)
 
-### [Download Bhavishya for Mac](https://github.com/Adarshagnihotri0/bahvishya-sheild-public/releases/latest/download/Bhavishya.dmg)
-
-Works on any recent Mac with Google Chrome.
+macOS 11 or later · Google Chrome 116+ (Brave and Edge work too) · free for personal use
 
 ## Install in 3 steps
 
-1. **Open** the downloaded `Bhavishya.dmg`.
-2. **Double-click "Install Bhavishya".**
-   If your Mac says it can't check the app: right-click "Install Bhavishya" → **Open** → **Open**.
-   If it asks to install "command line developer tools", click **Install** and wait, then double-click
-   "Install Bhavishya" again.
-3. **Add the Chrome helper (once).** Chrome opens on its extensions page and Bhavishya shows you how:
-   switch on **Developer mode** (top right) → **Load unpacked** → press **⌘⇧G**, then **⌘V**, then
-   **Enter** → **Select**.
+1. **Open** the downloaded `Bhavishya-Shield.dmg`.
+2. **Double-click "Install Bhavishya Shield".** It takes about a minute and asks no questions.
+   - If your Mac says it can't check the app: right-click it → **Open** → **Open**.
+   - If it asks to install "command line developer tools", click **Install**, wait, then double-click again.
+3. **Add the Chrome helper (once).** Chrome opens on its Extensions page with the folder path already copied.
+   Switch on **Developer mode** (top right) → **Load unpacked** → press **⌘⇧G**, **⌘V**, **Enter** → **Select**.
 
-That's it. Pip says hi on chatgpt.com when everything works. Bhavishya keeps itself up to date.
+Pip says hi on chatgpt.com when everything works. Shield checks for updates and installs them by itself.
+
+## What it catches
+
+| | |
+|---|---|
+| **Money** | Payment card numbers, IBANs, UPI IDs, IFSC codes |
+| **Identity** | Aadhaar, PAN, passport, Voter ID, ABHA health ID, GSTIN, US SSN, date of birth |
+| **Contact** | Email addresses, Indian and international phone numbers, postal codes in addresses |
+| **Secrets** | Passwords, API keys, AWS and Google Cloud keys, private keys, tokens, database URLs, `.env` secrets |
+| **Your own** | Any word, pattern, file name or folder you add as a rule |
+
+Numbers that have a checksum are checked properly, so random digits don't set it off: card numbers use Luhn,
+Aadhaar uses Verhoeff, IBANs use mod-97 and GSTINs use their own check character. Placeholders such as
+`your-api-key` or `xxxx` are ignored. For each rule you choose whether Shield should **warn**, **ask** or
+**block**. Files you attach are checked too, including PDFs. To check images and scanned pages as well, install
+Tesseract (`brew install tesseract`).
+
+**Works on:** ChatGPT, Claude, Gemini, Perplexity, Grok, Qwen and Telegram Web.
+
+## Private by design
+
+Shield runs on your Mac. Your prompts and files are checked locally and never sent to us or to anyone else.
+There's no account and no sign-in.
 
 ## Good to know
 
-- **Private by design.** Bhavishya checks everything on your Mac. Nothing you type is sent to us.
-- **Free for personal use.** Pro and Business plans with the full Pip are coming. Questions:
-  [adarshagnihotri46@gmail.com](mailto:adarshagnihotri46@gmail.com).
-- **To remove it:** open the disk image again and double-click "Uninstall Bhavishya".
-- **Other downloads** (the Chrome helper on its own, the installer as a zip) are on the
-  [releases page](https://github.com/Adarshagnihotri0/bahvishya-sheild-public/releases/latest).
+- **Remove it:** open the disk image again and double-click **"Uninstall Bhavishya Shield"**.
+- **Already installed?** There's nothing to do. Shield updates itself, and your rules stay as they are.
+- **Check your download:** each release lists `SHA256SUMS`. Run `shasum -a 256 Bhavishya-Shield.dmg` to compare.
+- **Other downloads** are on the [releases page](https://github.com/Adarshagnihotri0/bhavishya-sheild-public/releases/latest):
+  the Chrome helper on its own, and the installer as a zip.
+- **Questions, or Pro and Business plans:** [adarshagnihotri46@gmail.com](mailto:adarshagnihotri46@gmail.com).
 
 ---
 
-Copyright © 2026 Adarsh Agnihotri. Free for personal use under the [license](LICENSE); no changes,
-copies or products based on it. Bhavishya, Pip and their look are reserved: see [TRADEMARKS.md](TRADEMARKS.md).
-This repository holds downloads only.
+Copyright © 2026 Adarsh Agnihotri. Free for personal use under the [license](LICENSE); no changes, copies or
+products based on it. Bhavishya, Pip and their look are reserved: see [TRADEMARKS.md](TRADEMARKS.md). This
+repository holds downloads only.
