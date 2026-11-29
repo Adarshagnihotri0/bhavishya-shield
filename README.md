@@ -4,7 +4,7 @@
 key into ChatGPT, Claude or Gemini, and Shield catches it before it's sent. Pip, a small friendly helper, shows
 you what he found and lets you decide: send it anyway, or take it out. Everything is checked on your own Mac.
 
-### ⬇️ [Download Bhavishya Shield for Mac](https://github.com/Adarshagnihotri0/bhavishya-sheild-public/releases/latest/download/Bhavishya-Shield.dmg)
+### ⬇️ [Download Bhavishya Shield for Mac](https://github.com/Adarshagnihotri0/bhavishya-shield/releases/latest/download/Bhavishya-Shield.dmg)
 
 macOS 11 or later · Google Chrome 116+ (Brave and Edge work too) · free for personal use
 
@@ -47,7 +47,7 @@ There's no account and no sign-in.
 - **Remove it:** open the disk image again and double-click **"Uninstall Bhavishya Shield"**.
 - **Already installed?** There's nothing to do. Shield updates itself, and your rules stay as they are.
 - **Check your download:** each release lists `SHA256SUMS`. Run `shasum -a 256 Bhavishya-Shield.dmg` to compare.
-- **Other downloads** are on the [releases page](https://github.com/Adarshagnihotri0/bhavishya-sheild-public/releases/latest):
+- **Other downloads** are on the [releases page](https://github.com/Adarshagnihotri0/bhavishya-shield/releases/latest):
   the Chrome helper on its own, and the installer as a zip.
 - **Questions, or Pro and Business plans:** [adarshagnihotri46@gmail.com](mailto:adarshagnihotri46@gmail.com).
 
