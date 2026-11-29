@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 470" width="1240" height="470" role="img" aria-labelledby="t d">
+  <title id="t">How Bhavishya Shield works</title>
+  <desc id="d">1: you paste text or attach a file in ChatGPT, Claude, Gemini, Perplexity, Grok, Qwen or Telegram Web. 2: before it is sent, Shield checks it on your Mac for card numbers, Aadhaar, PAN, API keys, passwords and your own rules; nothing leaves your computer. 3: Pip shows what he found and you decide: take it out, or send it anyway.</desc>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker>
+  </defs>
+  <style>
+    .t{font:700 22px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+    .hs{font:600 16px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+    .s{font:400 13.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+    .xs{font:400 12.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+    .in{font:400 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+    .m{font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328}
+    .n{font:700 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}
+    .chip{font:500 12px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+    .btn{font:600 13.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    .ok{font:600 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1a7f37}
+  </style>
+  <rect x="1" y="1" width="1238" height="468" rx="18" fill="#fff" stroke="#d1d9e0"/>
+  <text x="40" y="52" class="t">How it works</text>
+  <text x="40" y="78" class="s">Shield checks what you're about to send to an AI chat, before it's sent.</text>
+
+  <!-- 1 -->
+  <circle cx="58" cy="122" r="16" fill="#0969da"/><text x="58" y="127" text-anchor="middle" class="n">1</text>
+  <text x="84" y="128" class="hs">You paste or attach</text>
+  <rect x="40" y="150" width="340" height="196" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <rect x="58" y="168" width="304" height="104" rx="12" fill="#fff" stroke="#d1d9e0"/>
+  <text x="74" y="196" class="in">Why was my payment declined?</text>
+  <text x="74" y="220" class="in">Card</text>
+  <rect x="108" y="205" width="160" height="22" rx="4" fill="#fff8c5"/>
+  <text x="112" y="221" class="m">4111 1111 1111 1111</text>
+  <rect x="74" y="238" width="150" height="24" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <rect x="84" y="244" width="18" height="12" rx="2" fill="#cf222e"/><text x="93" y="253" text-anchor="middle" style="font:700 7px sans-serif;fill:#fff">PDF</text><text x="108" y="254" class="chip">bank-statement.pdf</text>
+  <circle cx="340" cy="250" r="12" fill="#1f2328"/><path d="M340 256 L340 244 M335 249 L340 244 L345 249" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="58" y="298" class="xs">works on</text>
+  <text x="58" y="320" class="chip">ChatGPT · Claude · Gemini · Perplexity · Grok · Qwen · Telegram Web</text>
+
+  <line x1="392" y1="248" x2="448" y2="248" stroke="#59636e" stroke-width="2.5" marker-end="url(#g)"/>
+
+  <!-- 2 -->
+  <circle cx="478" cy="122" r="16" fill="#0969da"/><text x="478" y="127" text-anchor="middle" class="n">2</text>
+  <text x="504" y="128" class="hs">Checked on your Mac</text>
+  <rect x="460" y="150" width="340" height="196" rx="14" fill="#ddf4ff" stroke="#0969da"/>
+  <path d="M630 172 L 660 184 L 660 210 C 660 228, 646 240, 630 246 C 614 240, 600 228, 600 210 L 600 184 Z" fill="#fff" stroke="#0969da" stroke-width="2"/>
+  <path d="M617 210 L 627 220 L 644 200" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="630" y="272" text-anchor="middle" class="xs">card numbers · Aadhaar · PAN · passwords</text>
+  <text x="630" y="292" text-anchor="middle" class="xs">API keys · phone numbers · your own rules</text>
+  <rect x="510" y="306" width="240" height="26" rx="13" fill="#fff" stroke="#aceebb"/>
+  <text x="630" y="324" text-anchor="middle" class="ok">nothing leaves your computer</text>
+
+  <line x1="812" y1="248" x2="868" y2="248" stroke="#59636e" stroke-width="2.5" marker-end="url(#g)"/>
+
+  <!-- 3 -->
+  <circle cx="898" cy="122" r="16" fill="#0969da"/><text x="898" y="127" text-anchor="middle" class="n">3</text>
+  <text x="924" y="128" class="hs">You decide</text>
+  <rect x="880" y="150" width="320" height="196" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <rect x="898" y="168" width="284" height="160" rx="12" fill="#fff" stroke="#d1d9e0"/>
+  <text x="916" y="198" class="hs">Pip found 1 card number</text>
+  <text x="916" y="222" class="xs">Payment card · checked with Luhn</text>
+  <rect x="916" y="236" width="248" height="28" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="928" y="255" class="m">4111 •••• •••• 1111</text>
+  <rect x="916" y="280" width="120" height="34" rx="8" fill="#1f883d"/>
+  <text x="976" y="302" text-anchor="middle" class="btn" style="fill:#fff">Take it out</text>
+  <rect x="1044" y="280" width="120" height="34" rx="8" fill="#fff" stroke="#d1d9e0"/>
+  <text x="1104" y="302" text-anchor="middle" class="btn" style="fill:#1f2328">Send anyway</text>
+
+  <!-- footer -->
+  <line x1="40" y1="380" x2="1200" y2="380" stroke="#d1d9e0"/>
+  <text x="40" y="412" class="s">Each rule can <tspan style="font-weight:600;fill:#1f2328">warn</tspan>, <tspan style="font-weight:600;fill:#1f2328">ask</tspan> or <tspan style="font-weight:600;fill:#1f2328">block</tspan>. Numbers with a checksum (cards, Aadhaar, IBAN, GSTIN) are verified, so random digits don't set it off.</text>
+  <text x="40" y="440" class="s">Free for personal use · macOS 11 or later · Chrome 116+ (Brave and Edge work too)</text>
+</svg>

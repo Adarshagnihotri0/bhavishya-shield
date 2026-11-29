@@ -8,6 +8,8 @@ you what he found and lets you decide: send it anyway, or take it out. Everythin
 
 macOS 11 or later · Google Chrome 116+ (Brave and Edge work too) · free for personal use
 
+<p align="center"><img src="how-it-works.svg" alt="1: you paste text or attach a file in an AI chat. 2: Shield checks it on your Mac for card numbers, Aadhaar, PAN, passwords, API keys and your own rules; nothing leaves your computer. 3: Pip shows what he found and you choose Take it out or Send anyway." width="100%"></p>
+
 ## Install in 3 steps
 
 1. **Open** the downloaded `Bhavishya-Shield.dmg`.
